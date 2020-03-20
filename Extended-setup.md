@@ -87,7 +87,7 @@ Retrofit retrofit = new Retrofit.Builder()
                 .client(Iadt.getOkHttpClient())
                 .build();
 ```
-You can also add our interceptor to your custom client:
+Or you can add our interceptor to your custom OkHttpClient initialisation:
 ```java
 OkHttpClient client = new OkHttpClient.Builder()
                 .addInterceptor(Iadt.getOkHttpInterceptor())
