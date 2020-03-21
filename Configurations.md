@@ -25,3 +25,19 @@ This is our main on/off switch. Setting `enabled = false` will disable our plugi
 You can disable our release protection mechanisms and enable our library in your release builds, which can be useful for beta versions or internal distributions using release builds. To do so, include `enabledOnRelease = true` in your configuration.
 
 Remember that you also need to stop using our `noop` artifact in your release dependencies. Replace it by any of our operational ones: `androidx` or `support`.
+
+## 3. Source inclusion and Source Inspection
+
+When this library is enabled, **your source code get exposed to anyone who get your APK**. It can be navigate and visualize throw our UI and someone could also extract them un-compiled from your APK file.
+
+If you don't want to show all or some of your proprietary sources in your internal builds, you have few options:
+
+* ~~(TODO) Exclude concrete source files by configuration. Useful for specific files with sensible information like passwords, api keys,...~~
+* Disable source inclusion by configuration, using `sourceInclusion = false`. Your apk will not include your sources but assets inspection will be available in our overlay.
+* Disable source inspection by configuration, using `sourceInspection = false`. Your apk will not include your sources and our interface will not show your assets.
+<!--* ~~(TODO) Enable tester mode~~-->
+* Disable our library by configuration, using `enabled = false`. Your apk will not include your sources and all our features will be disabled but in your apk.
+* Disable our library by using the `noop` dependency. No source included, all disabled and with minimal apk size increase.
+
+Disabling source inclusion or source inspection you also lost the following features: browse sources, view source, share source and stacktrace navigation throw your source lines.
+
