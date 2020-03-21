@@ -6,4 +6,4 @@ This wiki extends the information found in our standard docs ([README](https://g
 
 * [Features (out of date)](https://github.com/rafaco/InAppDevTools/wiki/Features)
 * [Setup](https://github.com/rafaco/InAppDevTools/wiki/Setup)
-* [Configuration](https://github.com/rafaco/InAppDevTools/wiki/Configuration)
+* [Configuration](https://github.com/rafaco/InAppDevTools/wiki/Configurations)
