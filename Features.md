@@ -1,7 +1,5 @@
 > This page is out of date. It will be reviewed soon
 
-## Features <a name="features"/>
-
 ### Overlay system <a name="overlay"/>
 We use overlays to show information over your app instead of activities
 - Adjust any of our views over your app while you still using it
