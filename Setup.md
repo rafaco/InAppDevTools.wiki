@@ -36,19 +36,14 @@ For the library you have to choose between `androidx` or `support` artefacts acc
 
 Go to your **app** module and open the **build.gradle** file: 
 1. Apply our plugin
-2. Ensure `targetCompatibility` with Java8 at least
-3. Include our libraries in your `dependencies` list. 
+2. Include our libraries in your `dependencies` list. 
 
 ```gradle
 apply plugin: 'com.android.application'
 apply plugin: 'es.rafaco.inappdevtools'
 
-android {
-    ...
-    compileOptions {
-        targetCompatibility JavaVersion.VERSION_1_8
-    }
-}
+android {...}
+
 dependencies {
     debugImplementation 'es.rafaco.inappdevtools:androidx:0.0.54'
     //debugImplementation 'es.rafaco.inappdevtools:support:0.0.54'
@@ -76,28 +71,6 @@ We don't currently support them but you can use our library in the android compi
 * Ionic: TODO
 
 A plugin for each framework are in mind but with low priority. It could automate the installation, extends info panels, fire platform events, redirect logs, include sources and inspect view (dart or webview). Join us and take this task :)
-
-
-# Enable network inspection (optional)
-If your app use Retrofit or OkHttp, we can record all network communications and allow you to inspect and report them. To enable it, add our OkHttpClient to your Retrofit builder:
-
-```java
-Retrofit retrofit = new Retrofit.Builder()
-                .baseUrl(BASE_URL)
-                .client(Iadt.getOkHttpClient())
-                .build();
-```
-Or you can add our interceptor to your custom OkHttpClient initialisation:
-```java
-OkHttpClient client = new OkHttpClient.Builder()
-                .addInterceptor(Iadt.getOkHttpInterceptor())
-                ...
-                .build();
-Retrofit retrofit = new Retrofit.Builder()
-                .baseUrl(BASE_URL)
-                .client(client)
-                .build();
-```
 
 
 # Including additional Gradle modules (optional)
