@@ -26,15 +26,7 @@ allprojects {
 }
 ```
 
-For the library you have to choose between `androidx` or `support` artefacts according to the Android libraries used in your project. `noop` artefact is also available.
-
-| ArtifactId | Description |
-|---|---|
-|`support` | For legacy projects using Android Support libraries.|
-|`androidx` | For modern projects using AndroidX libraries.|
-|`noop` | No operational, for your release compilations. Compatible with AndroidX and Support projects.|
-
-Go to your **app** module and open the **build.gradle** file: 
+Then go to your **app** module and open the **build.gradle** file: 
 1. Apply our plugin
 2. Include our libraries in your `dependencies` list. 
 
@@ -52,7 +44,15 @@ dependencies {
 }
 ```
 
-For AndroidX we currently required Jetifier enabled. Check it on your **root** module in **gradle.properties** file:
+For the library you have to choose between `androidx` or `support` artefacts according to the Android libraries used in your project. `noop` artefact is also available.
+
+| ArtifactId | Description |
+|---|---|
+|`support` | For legacy projects using Android Support libraries.|
+|`androidx` | For modern projects using AndroidX libraries.|
+|`noop` | No operational, for your release compilations. Compatible with AndroidX and Support projects.|
+
+For AndroidX we currently required Jetifier enabled (transitive). Check it on your **root** module in **gradle.properties** file:
 
 ```gradle
 android.useAndroidX=true
