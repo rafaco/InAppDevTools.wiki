@@ -1,7 +1,7 @@
 
 # Compatibility
-- Android Sdk Version from API 16 (Jelly Bean) to API 30 (R)
-- Java 7 and 8 projects
+- Android from API 16 (Jelly Bean) to API 30 (R)
+- Java 7 and Java 8
 - Gradle version: //TODO
 
 # Detailed Setup
