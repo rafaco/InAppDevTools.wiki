@@ -1,8 +1,8 @@
 
 # Compatibility
-- minSdkVersion >= 16 (Jelly Bean)
-- Minimum Gradle version: //TODO
-- Android R ready!
+- Android Sdk Version from API 16 (Jelly Bean) to API 30 (R)
+- Java 7 and 8 projects
+- Gradle version: //TODO
 
 # Detailed Setup
 
