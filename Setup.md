@@ -44,7 +44,7 @@ dependencies {
 }
 ```
 
-For the library you have to choose between `androidx` or `support` artefacts according to the Android libraries used in your project. `noop` artefact is also available.
+For the library you have to choose between `androidx` or `support` artifacts according to the Android libraries used in your project. `noop` artifact is also available.
 
 | ArtifactId | Description |
 |---|---|
