@@ -1,12 +1,26 @@
 
-Standard user don't need to manually download or build our artifacts as they are available at public repositories preconfigured by Android Studio. Just follow the installation process in our ([README](https://github.com/rafaco/InAppDevTools/blob/master/README.md#setup) to add our dependencies and rebuild your project.
+Standard user don't need to manually download or build our artifacts as they are available at public repositories preconfigured by Android Studio. Just follow the installation instructions in our [README](https://github.com/rafaco/InAppDevTools/blob/master/README.md#setup) to add our dependencies and rebuild your project.
 
-Following instructions are for advanced user who want to change or improve our library source code and build their own version of InAppDevTools. Remember to contribute your changes using a Pull Request and we will integrate them into our codebase for our community.
+Following instructions are for advanced user who want to apply changes to our source code and build their own version of InAppDevTools. Remember to contribute your changes using a Pull Request and we will integrate them into our codebase for our community.
+
+## Open an issue (optional)
+
+It's recommended (but not compulsory) to start creating an issue related to your plans, to let us know that you are going to work on it. It allow to sync our efforts and to avoid doing the same task twice. You could also receive helpful tips, recommendations and advises about the areas you are going to modify.
+
+## Pull requests
+
+Use a Pull Request to send us your changes and we will integrate them as soon as possible. 
+
+Working on your first Pull Request? You can learn how from this *free* series, [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github). Feel free to ask for help; everyone is a beginner at first 😸
 
 
-### Artifacts
 
-All artifacts are generated from a single project [hosted in this repo](https://github.com/rafaco/InAppDevTools), each one using different combinations of Gradle module and variant.
+
+## Building our project
+
+### Project structure
+
+All our artifacts are generated from the same Android Studio project [hosted in this repo](https://github.com/rafaco/InAppDevTools). Each one use a different combinations of Gradle module and variant.
 
 | Artifact | Module | Variant | Description | Publication |
 | --- | --- | --- | --- | --- |
@@ -20,7 +34,7 @@ All artifacts are generated from a single project [hosted in this repo](https://
 | inappdevtools.org | [website](https://github.com/rafaco/InAppDevTools/tree/master/website) | - | Promo website  | [inappdevtools.org](https:/inappdevtools.org) |
 
 
-### Building AndroidX or Support artifacts
+### AndroidX/Support artifacts
 
 Our project have predefined "Run Configurations" for AndroidX or Support builds per each module. Use them to automatically switch between AndroidX or Support builds.
 
@@ -38,7 +52,8 @@ Sources at our repo should always be ready to build support variant, as it also 
 
 To build all our artifacts and publish them to your local Maven repository, use `Deploy all to local (DEV)` run configuration predefined in our project. Individual run configurations are also available and named like `Publish [MODULE] [VARIANT] to LOCAL`.
 
-### Using local artifacts
+
+### Using your local artifacts
 
 To load locally published artifacts into your app, you have to add local repositories definitions to your project.
 
@@ -109,12 +124,6 @@ Following badges are related to master branch. For other branches check at [http
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=rafaco_InAppDevTools&metric=coverage)](https://sonarcloud.io/dashboard?id=rafaco_InAppDevTools)
 [![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=rafaco_InAppDevTools&metric=duplicated_lines_density)](https://sonarcloud.io/dashboard?id=rafaco_InAppDevTools)
 [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=rafaco_InAppDevTools&metric=ncloc)](https://sonarcloud.io/dashboard?id=rafaco_InAppDevTools)
-
-### Pull requests
-
-Use a Pull Request to send us your changes and we will integrate them as soon as possible. 
-
-Working on your first Pull Request? You can learn how from this *free* series, [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github). Feel free to ask for help; everyone is a beginner at first 😸
 
 
 ## Coding standards
