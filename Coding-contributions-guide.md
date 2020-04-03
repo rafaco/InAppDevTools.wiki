@@ -1,7 +1,7 @@
 
 Standard user don't need to manually download or build our artifacts as they are available at public repositories preconfigured by Android Studio. Just follow the installation instructions in our [README](https://github.com/rafaco/InAppDevTools/blob/master/README.md#setup) to add our dependencies and rebuild your project.
 
-Following instructions are for advanced user who want to apply changes to our source code and build their own version of InAppDevTools. Remember to contribute your changes using a Pull Request and we will integrate them into our codebase for our community.
+Following instructions are for advanced user who want to apply changes to our source code, test them locally and send us a Pull Request. You will become a proper contributor and our community will be grateful to you for life! From small bug fixing to big new features.
 
 ## Open an issue (optional)
 
