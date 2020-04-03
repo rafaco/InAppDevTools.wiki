@@ -5,7 +5,7 @@ Following instructions are for advanced user who want to apply changes to our so
 
 ## Open an issue (optional)
 
-It's recommended (but not compulsory) to start creating an issue related to your plans, to let us know that you are going to work on it. It allow to sync our efforts and to avoid doing the same task twice. You could also receive helpful tips, recommendations and advises about the areas you are going to modify.
+It's recommended, but not compulsory, to start creating an issue related to your plans, to let us know that you are going to work on it. It allow to sync our efforts and to avoid doing the same task twice. You could also receive helpful tips, recommendations and advises about the areas you are going to modify.
 
 ## Pull requests
 
