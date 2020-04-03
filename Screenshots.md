@@ -1,1 +1,8 @@
 [[screenshots/Iadt_Home.jpg]]
+[[screenshots/Iadt_Info.jpg]]
+[[screenshots/Iadt_Crash.jpg]]
+[[screenshots/Iadt_Source.jpg]]
+[[screenshots/Iadt_Logs.jpg]]
+[[screenshots/Iadt_Storage.jpg]]
+[[screenshots/Iadt_View.jpg]]
+[[screenshots/Iadt_View2.jpg]]
