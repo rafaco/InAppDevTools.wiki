@@ -1,8 +1,7 @@
-[[screenshots/Iadt_Home.jpg]]
-[[screenshots/Iadt_Info.jpg]]
-[[screenshots/Iadt_Crash.jpg]]
-[[screenshots/Iadt_Source.jpg]]
-[[screenshots/Iadt_Logs.jpg]]
-[[screenshots/Iadt_Storage.jpg]]
-[[screenshots/Iadt_View.jpg]]
-[[screenshots/Iadt_View2.jpg]]
+![Home](../screenshots/Iadt_Home.jpg)
+![Info](../screenshots/Iadt_Info.jpg)
+![Crash](../screenshots/Iadt_Crash.jpg)
+![Source](../screenshots/Iadt_Source.jpg)
+![Storage](../screenshots/Iadt_Storage.jpg)
+![View](../screenshots/Iadt_View.jpg)
+![View 2](../screenshots/Iadt_View2.jpg)
