@@ -1,4 +1,4 @@
-![Home](../screenshots/Iadt_Home.jpg)
+![Home](screenshots/Iadt_Home.jpg)
 ![Info](../screenshots/Iadt_Info.jpg)
 ![Crash](../screenshots/Iadt_Crash.jpg)
 ![Source](../screenshots/Iadt_Source.jpg)
