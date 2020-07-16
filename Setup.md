@@ -1,10 +1,11 @@
 
 # Host app compatibility
-- Android minSdkVersion declared: API 14 - Ice Cream Sandwich
+- Android minSdkVersion: API 14 - Ice Cream Sandwich
 - Android minSdkVersion real: API 16 - Jelly Bean. Internally disabled for API 14-15 devices
 - Android libraries: AndroidX and Support
-- Java sources: Java 7 and Java 8
 - Gradle version: //TODO
+- Sources: Java and Kotlin
+- Java version: Java 7 and Java 8
 
 # Detailed Setup
 
