@@ -47,6 +47,14 @@ This techniques overrides standard switch on Android Studio via "Build Variants"
 
 Sources at our repo should always be ready to build support variant, as it also works on AndroidX project but not the other way around. Test your build switching to Androidx but perform a last build using Support libraries before committing, to restore support sources.
 
+### 'Sync' in Android Studio 4.0 or above
+
+Starting from Android Studio 4.0 (May 2020), "Sync Project with Gradle files" feature will not work when called directly on this project and you will see the following error:
+```error
+This project uses AndroidX dependencies, but the 'android.useAndroidX' property is not enabled. Set this property to true in the gradle.properties file and retry.
+The following AndroidX dependencies are detected: ...
+```
+You have to use any of our "Run Configurations" and the dependent 'Sync' will work, as they properly setup 'android.useAndroidX' flags before calling 'Sync'.
 
 ### Publishing to your local repository
 
