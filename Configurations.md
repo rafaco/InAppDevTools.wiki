@@ -38,19 +38,28 @@ Following flags are only using on runtime and allows to improve the experience o
 | `teamEmail` | String | null | Default email to use for reports |
 | `teamLinks` | Map[String:String]| null | Collection of links to shown in team screen. Use Groovy map of name:url |
 
-## Feature switch flags
-Following flags allows to enable/disable some of our features. They are mainly used in runtime, with the exception of `sourceInclusion` and `sourceInspection`, that are used on build time by our plugin and can decrease your apk size.
+## Build feature switch flags
+Following flags allows to enable/disable some of our features excluding them from build. They affect your compilation and can not be enabled in runtime.
 
 | Property | Type | Default | Description |
 | --- | --- | --- | --- |
 | `sourceInclusion` | boolean | true | Disable including this module sources in your apk. Read [Exposed sources disclaimer](#exposed_sources) |
 | `sourceInspection` | boolean | true | Disable source features and source inclusion. Read [Exposed sources disclaimer](#exposed_sources) |
+| `networkInspection` | boolean | true | Disable network interceptor and inspection feature. Auto disabled if Pandora startup failed. |
+
+## Runtime feature switches
+Following flags allows to enable/disable some of our features at runtime.
+
+| Property | Type | Default | Description |
+| --- | --- | --- | --- |
+| `viewInspection` | boolean | true | Disable view inspection feature. Auto disabled if Pandora startup failed. |
+| `storageInspection` | boolean | true | Disable storage inspection features. Auto disabled if Pandora startup failed. |
 | `overlayEnabled` | boolean | true | Disable our overlay interface  |
 | `invocationByShake` | boolean | true | Disable opening our UI on device shake |
 | `invocationByIcon` | boolean | true | Enable a permanent overlay icon to open our UI |
 | `invocationByNotification` | boolean | false | Show a permanent notification to open the UI. Warning: it currently use a foreground service so your app will not be killed on background |
 | `callDefaultCrashHandler` | boolean | false | Propagate unhandled exceptions to the default handler (for Crashlytics and similar) |
-| `injectEventsOnLogcat` | boolean | false | Inject IadtEvents on logcat to see them on the standard Logcat output. |
+| `injectEventsOnLogcat` | boolean | true| Inject IadtEvents on logcat to see them on the standard Logcat output. |
 
 
 # Usages
