@@ -84,3 +84,9 @@ To do so just apply our plugin to their build.gradle file:
 ```gradle
 apply plugin: 'es.rafaco.inappdevtools'
 ```
+
+# Granting overlay permissions via ADB
+Our app require drawing over other apps permissions, which should be manually granted by the user. On MDM devices, the granting activity are usually blocked and you can not do it by tapping. A workaround is to grant the permission from a computer using the following ADB command: 
+```gradle
+adb shell pm grant [YOUR_APPLICATION_ID] android.permission.SYSTEM_ALERT_WINDOW
+```
