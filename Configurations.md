@@ -8,7 +8,7 @@ inappdevtools {
     teamEmail = 'email@domain.com'
 }
 ```
-All available properties with descriptions can be found in our wiki. <a href="https://github.com/rafaco/InAppDevTools/wiki/Configurations">Read More</a>.
+All available properties with descriptions can be found in our here.
 
 You can also override your build configuration at **run time** from our UI (Overlay toolbar > More > Setting) or programmatically calling us from your sources. Runtime values will be lost when cleaning your app data, restoring the build ones from our gradle extension.
 ```java
